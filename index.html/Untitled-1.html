@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ogun State BPMS - Bill Payment Confirmation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="payment-preview.css">
+
+<style>
+
+  /* ---------------- GLOBAL ---------------- */
+  body{
+    margin:0;
+    padding:0;
+    background:#f4f4f4;
+    font-family:'Roboto',Arial,sans-serif;
+    color:#333;
+  }
+
+  .container{
+    max-width:480px;
+    margin:auto;
+    min-height:100vh;
+    background:#fff;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+  }
+
+
+  /* ---------------- HEADER (GREEN APPLIED) ---------------- */
+  .header{
+    display:flex;
+    align-items:center;
+    padding:14px 12px;
+    border-bottom:1px solid #eee;
+    background:#0b6d0b;
+    position:relative;
+    gap:6px;
+  }
+
+  .header img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    margin-right:6px;
+    object-fit:cover;
+    background:#fff;
+    flex-shrink:0;
+  }
+
+  .header-text{
+    display:flex;
+    flex-direction:column;
+    line-height:0.9;
+    font-size:13px;
+    font-weight:900;
+    color:#fff;
+    margin-left:0;
+    text-align:left;
+    flex:1;
+    min-width:0;
+    padding-right:58px;
+  }
+
+  .header-subtitle{
+    font-size:11px;
+    font-weight:800;
+    color:#eef7ee;
+    margin-top:1px;
+    letter-spacing:0.2px;
+  }
+
+  .header-home{
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#eee;
+    font-size:13px;
+    white-space:nowrap;
+    margin-left:auto;
+  }
+
+  .header-home::before{
+    content:"|";
+    margin:5 10px;
+    color:#ccc;
+  }
+
+  /* ---------------- HERO AREA ---------------- */
+  .hero-image-container{
+    text-align:left;
+    padding-right:0;
+    background:none;
+  }
+
+  .hero-image{
+    width:100%;
+    height:auto;
+    position:relative;
+    margin-top:24px;
+    overflow:hidden;
+  }
+
+  .hero-building{
+    position:relative;
+    width:100%;
+    max-width:430px;
+    height:auto;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+    margin:0;
+  }
+
+  /* ---------------- BILL DETAILS ---------------- */
+  .details-box{
+    margin:30px;
+    background:#fff;
+    padding:0 30px 45px;
+    border-top:2px solid #fffbfa;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0, 0, 0, 0.08);
+  }
+
+  .details-box h2{
+    font-size:18px;
+    margin:0;
+    padding:18px 0 10px;
+    font-weight:700;
+    color:#0b6d0b;
+    display:block;
+    width:100%;
+    box-sizing:border-box;
+    border-bottom:2px solid #ececec;
+  }
+
+  table{
+    width:100%;
+    font-size:18px;
+    border-collapse:collapse;
+    margin-top:12px;
+  }
+
+  td{
+    padding:15px 0;
+    border-bottom:0 solid #eee;
+  }
+
+  .label{color:#444;width:40%;}
+  .value{font-weight:900;text-align:right;}
+
+  .paid-status{
+    color:#0b6d0b;
+    font-weight:900;
+  }
+
+  /* ---------------- PAYMENT METHODS ---------------- */
+  .payment-logo-wrap{
+    margin:18px 30px 0;
+    text-align:center;
+  }
+
+  .payment-logo-wrap img{
+    width:100%;
+    max-width:320px;
+    height:auto;
+    object-fit:contain;
+    display:block;
+    margin:0 auto;
+  }
+
+  /* ---------------- ABOUT ---------------- */
+  .about-section{
+    background:#e9f5e9;
+    padding:22px;
+    font-size:14px;
+    line-height:1.55;
+    margin-top:30px;
+  }
+
+  .about-section h2{
+    margin-top:0;
+    color:#0b6d0b;
+    font-size:17px;
+  }
+
+  .contact-unit strong{
+    display:block;
+    margin-top:8px;
+    font-weight:900;
+  }
+
+  .contact-unit a{
+    color:#0b6d0b;
+    font-weight:bold;
+    text-decoration:none;
+  }
+
+  /* ---------------- FOOTER ---------------- */
+  footer{
+    background:#0b6d0b;
+    color:#fff;
+    text-align:center;
+    font-size:12px;
+    padding:16px 0;
+    margin-top:10px;
+  }
+
+  footer a{color:#fff;font-weight:bold;}
+
+</style>
+</head>
+
+<body>
+ 
+<div class="container">
+
+  <header class="header">
+    <img src="https://i.ibb.co/C5NnmGR3/logo-notext.png" alt="logo-notext">
+    <div class="header-text">
+      <span>OGUN STATE GOVERNMENT</span>
+      <span class="header-subtitle">BILLING & PAYMENT MANAGEMENT SERVICE (BPMS)</span>
+    </div>
+    <span class="header-home">Home</span>
+  </header>
+
+  <div class="hero-image-container">
+    <div class="hero-image">
+      <img src="https://i.imgur.com/e6hagIw.png"
+           alt="Ogun State Attraction"
+           class="hero-building">
+    </div>
+  </div>
+
+  <div class="details-box">
+    <h2>Billing Details</h2>
+
+    <table>
+      <tr><td class="label">Payment Code</td><td class="value">#0140000572800</td></tr>
+      <tr><td class="label">Bill Description</td><td class="value">MINIMUM TAX</td></tr>
+      <tr><td class="label">Billed To</td><td class="value">OKOLI GIFT ESEOWONCHO</td></tr>
+      <tr><td class="label">Ministry</td><td class="value">internal revenue servive IRS </td></tr>
+      <tr><td class="label">Service</td><td class="value">MINIUMUM TAX </td></tr>
+      <tr><td class="label">Bill Date</td><td class="value">7th JANUARY, 2026</td></tr>
+      <tr><td class="label">Bill Number</td><td class="value">#0140000572800</td></tr>
+      <tr><td class="label">Billed Amount</td><td class="value">N10,300</td></tr>
+      <tr><td class="label">Bill Status</td><td class="value paid-status">Paid</td></tr>
+    </table>
+
+  </div>
+
+  <div class="payment-logo-wrap">
+    <img src="https://pay.ogunstate.gov.ng/images/payment-providers-logos.png" alt="Remita, Xpress Payment, Visa and MasterCard logos">
+  </div>
+
+  <div class="about-section">
+    <h2>About BPMS</h2>
+    The BPMS is a centralized repository for authentic bills and demand notices from all Ministries, Departments and
+    Agencies of the Ogun State Government. All genuine bills have a unique Payment Code and QR Code for verification.
+    Receipts are automatically generated and payment can be made online or at bank branches.
+
+    <div class="contact-unit">
+      <strong>Customer Service Unit:</strong>
+      Telephone: 0700 777 5555<br>
+      Email: <a href="mailto:pay@ogunstate.gov.ng">pay@ogunstate.gov.ng</a>
+    </div>
+
+    <div class="contact-unit">
+      <strong>Office:</strong>
+      Ministry of Finance, Ogun State Government, State Secretariat, Oke Mosan, Abeokuta.
+    </div>
+  </div>
+
+  <footer>
+   &copy; 2025 Ogun State Government — All Rights Reserved | <a href="#">Privacy Policy</a>
+  </footer>
+
+</div>
+</body>
+</html>
